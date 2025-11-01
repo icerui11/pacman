@@ -1,0 +1,5 @@
+west:
+  command: /home/rui/zephyrproject/.venv/bin/west build -p always -d applications/build
+    -b nrf52840dk/nrf52840 applications/bluetooth-buttons-zephyr/
+  topdir: /home/rui/zephyrproject
+  version: 1.4.0
